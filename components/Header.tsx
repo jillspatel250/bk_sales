@@ -21,7 +21,7 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
             <img 
-              src="/harsh-logo.png" 
+              src="/harsh_logo.png" 
               alt="Harsh Fashion" 
               className="h-28 w-auto"
             />

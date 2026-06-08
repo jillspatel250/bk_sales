@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand Info */}
           <div>
-            <h3 className="text-2xl font-bold mb-4">HARSH</h3>
+            <h3 className="text-2xl font-bold mb-4">BK SALES</h3>
             <p className="text-background/80 mb-4">
               Luxury fashion for the modern you. Discover elegance in every collection.
             </p>
@@ -60,7 +60,7 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-background/80">
                 <Mail className="w-4 h-4" />
-                <span>support@harsh.com</span>
+                <span>support@bksales.com</span>
               </li>
               <li className="flex items-center gap-2 text-background/80">
                 <MapPin className="w-4 h-4" />
@@ -76,7 +76,7 @@ export default function Footer() {
               Connect with us on WhatsApp for personalized support and exclusive offers.
             </p>
             <a
-              href="https://api.whatsapp.com/send/?phone=8140009897&text=Hello+I+want+to+buy+the+study+table&type=phone_number&app_absent=0"
+              href="https://api.whatsapp.com/send/?phone=9898641615&text=Hello+I+want+to+buy+the+study+table&type=phone_number&app_absent=0"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-accent text-accent-foreground px-4 py-2 rounded-lg font-semibold hover:opacity-90 transition-opacity"
@@ -92,7 +92,7 @@ export default function Footer() {
           {/* Bottom Info */}
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-background/70 text-sm">
             <p>
-              © {currentYear} Harsh Fashion. All rights reserved.
+              © {currentYear} BK SALES. All rights reserved.
             </p>
             <div className="flex gap-6">
               <Link href="#" className="hover:text-accent transition-colors">

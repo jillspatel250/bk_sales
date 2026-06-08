@@ -3,7 +3,7 @@
 import { ShoppingBag } from 'lucide-react';
 import { useState } from 'react';
 
-const WHATSAPP_NUMBER = '918140009897';
+const WHATSAPP_NUMBER = '9898641615';
 
 const openWhatsApp = (productName: string, productPrice: string) => {
   const message = `Hello I want to buy the study table`;
@@ -17,7 +17,7 @@ export default function Products() {
   const products = [
     {
       id: 1,
-      name: 'HF HARSH FASHION Natural Wood Laptop Table',
+      name: 'BK SALES Natural Wood Laptop Table',
       category: 'Laptop Tables',
       price: '₹3,499',
       image: '/laptop-table-1.png',
@@ -25,7 +25,7 @@ export default function Products() {
     },
     {
       id: 2,
-      name: 'HF HARSH FASHION Modern Black Laptop Table',
+      name: 'BK SALES Modern Black Laptop Table',
       category: 'Laptop Tables',
       price: '₹2,999',
       image: '/laptop-table-2.png',
@@ -33,7 +33,7 @@ export default function Products() {
     },
     {
       id: 3,
-      name: 'HF HARSH FASHION Premium Quality Laptop Desk',
+      name: 'BK SALES Premium Quality Laptop Desk',
       category: 'Laptop Tables',
       price: '₹3,999',
       image: '/laptop-table-3.png',
@@ -41,7 +41,7 @@ export default function Products() {
     },
     {
       id: 4,
-      name: 'HF HARSH FASHION table Artistic Pink Laptop Table',
+      name: 'BK SALES table Artistic Pink Laptop Table',
       category: 'Laptop Tables',
       price: '₹3,299',
       image: '/laptop-table-4.png',
