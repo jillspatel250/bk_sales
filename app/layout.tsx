@@ -7,7 +7,7 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Harsh Fashion - Study Tables',
+  title: 'BK SALES - Study Tables',
   description: 'Discover premium fashion collections. Explore elegant designs and exclusive styles at Harsh Fashion.',
   generator: 'v0.app',
   icons: {
